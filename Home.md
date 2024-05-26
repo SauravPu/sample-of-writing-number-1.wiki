@@ -6,7 +6,7 @@ Here is my text!! Hooray I've done it!! Also here is the link that has been crea
 
 Yeah also here is my fucking image. Take a good fucking look at it below and rate the handsomeness from 1 to 10 (not that I care about what you rating..gaand maraao...I just wrote this because the entire code is a part of my learning process...suck my motherfucking cock)
 
-
+[It's meeee](https://github.com/SauravPu/sample-of-writing-number-1/blob/main/Photo.jpg)
 
 ## Heading 2
 
