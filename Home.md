@@ -1,3 +1,10 @@
+
+TABLE OF CONTENTS
+
+#Table of contents
+1. [My topic title](#heading-1)
+2. [My topic subtitle](#heading-2)
+
 # Heading 1
 
 Here is my text!! Hooray I've done it!! Also here is the link that has been created as per instructions from Jordan Da who is my instructor in this course
@@ -28,3 +35,4 @@ Welcome to the sample-of-writing-number-1 wiki
 |Economic factors|Greater employment opportunities now available in the UK|
 |Social Factors|Increase in preference for technology and sustainability in the customer base of the UK|
 |Technological factors|Increased customer preferences for robotics|
+
