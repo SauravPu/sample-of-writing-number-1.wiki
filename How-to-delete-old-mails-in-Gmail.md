@@ -6,6 +6,7 @@ _The Gmail application is a tool that is used by people today for communicating 
 ## Detailed overview
 To access the Gmail application search "Gmail" as a keyword or look for ![Gmail Icon](https://github.com/SauravPu/sample-of-writing-number-1/blob/main/gmailicon.PNG)icon on your device (mobile phone, laptop or desktop pc etc). After clicking on the icon you will observe a long of trail of your mails show up on the screen. The layout mainly looks as the image given below.
 
-
+![Gmail initial screen Layout](https://github.com/SauravPu/sample-of-writing-number-1/blob/main/gmailscreen.PNG)
+Mails sent or received can be accessed through the drop 
 
 ## Example
