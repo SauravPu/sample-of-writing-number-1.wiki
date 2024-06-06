@@ -19,7 +19,7 @@ An exemplar step that can be performed in case of seeing any previously deleted 
 
 step 1: Click on the 9 dots nearby the account profile picture after opening chrome
 
-s
+
 
 Step 2: Click on the ![Gmail Icon](https://github.com/SauravPu/sample-of-writing-number-1/blob/main/gmailicon.PNG) icon in the drop down menu
 
