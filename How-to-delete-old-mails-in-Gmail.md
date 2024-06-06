@@ -1,6 +1,18 @@
 # How to delete old mails from Gmail
 
-Table of con
+Table of contents
+
+#Table of contents
+1. [The Gmail Application](#the-gmail-application)
+2. [Summary](#summary)
+3. [Detailed overview](#detailed-overview)
+4. [Example](#example)
+5. [How to delete old mails](#how-to-delete-old-mails)
+6. [A summary](#a-summary)
+7. [Prerequisites](#prerequisites)
+8. [Steps](#steps)
+9. [Result](#result)
+10. [Example](#further-example)
 
 ## The Gmail Application
 
@@ -37,8 +49,16 @@ Step 4: Look for your previous deleted or lost mail in the page that comes after
 
 ## How to delete old mails
 
-### Summary
+### A Summary
+This section plans to provide a detailed discussion through a series of steps regarding how to _delete old emails_ in Gmail. Day to day usage of different applications and websites demands log in registration using your Gmail account. As a result, after a long period your account can be filled with unnecessary messages related to product or service promotions from those third party applications or websites. This documentation provides a pathway to get rid of such previous unwanted messages which gradually eat up a lot of space in your account. 
+
 ### Prerequisites
+The prerequisites for performing this action include:
+* Strong internet connectivity
+* An opened Gmail account ready for use
+
 ### Steps
+Step 1: Look out for statistic in the lop left side of the initial page of your account 
+
 ### Result
-### Example 
+### Further Example 
